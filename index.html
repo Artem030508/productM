@@ -242,19 +242,19 @@
       if (typeof ym === 'function') ym(114856410, 'reachGoal', name); // Метрика
       console.log('Событие:', name);
     }
-    document.getElementById('rec-btn').addEventListener('click', () => {
+    document.getElementById('trial-btn').addEventListener('click', () => {
       trackEvent('recording_click');
     });
      document.getElementById('sub-btn').addEventListener('click', () => {
       trackEvent('subscriptions_click');
     });
-     document.getElementById('what_btn').addEventListener('submit', () => {
+     document.getElementById('whatsapp-btn').addEventListener('click', () => {
       trackEvent('whatsapp_click');
     });
-    document.getElementById('call_btn').addEventListener('submit', () => {
+    document.getElementById('call-btn').addEventListener('click', () => {
       trackEvent('call_click');
     });
-    document.getElementById('num_btn').addEventListener('submit', () => {
+    document.getElementById('signup-form').addEventListener('submit', () => {
       trackEvent('number_click');
     });
   </script>
