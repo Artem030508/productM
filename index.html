@@ -223,6 +223,16 @@
       if (typeof ym === 'function') ym(114854103, 'reachGoal', name); // Метрика
       console.log('Событие:', name);
     }
+
+    document.getElementById('try-btn').addEventListener('click', () => {
+      trackEvent('try_click');
+    });
+     document.getElementById('tg-btn').addEventListener('click', () => {
+      trackEvent('telegram_click');
+    });
+     document.getElementById('email-form').addEventListener('submit', () => {
+      trackEvent('email_submit');
+    });
   </script>
 </body>
 </html>
